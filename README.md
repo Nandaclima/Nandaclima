@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Olá, eu sou Fernanda
 
-<!--
-**Nandaclima/Nandaclima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Sobre mim
+Sou estudante focada em tecnologia.
 
-Here are some ideas to get you started:
+## 🧠 O que eu faço
+- Pesquisa e estudo visando evolução constante.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔍 Atualmente
+- Cursos voltados para fundamentos da lógica de programação. 
+ 
+## 📫 Contato
+- 📧 Email: fernandaatech@gmail.com
+
+---
+💡 Sempre disponível a trocar ideias sobre tecnologia e inovação.
